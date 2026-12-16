@@ -57,6 +57,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0001-two-sum/) | Easy |
+| [0013-roman-to-integer](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0217-contains-duplicate](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -81,6 +82,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0836-rectangle-overlap/) | Easy |
@@ -134,6 +136,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0242-valid-anagram](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
