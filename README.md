@@ -24,6 +24,7 @@
 | [1550-three-consecutive-odds](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1550-three-consecutive-odds/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -152,6 +153,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2315-count-asterisks](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2315-count-asterisks/) | Easy |
@@ -237,6 +239,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0541-reverse-string-ii](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0541-reverse-string-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
