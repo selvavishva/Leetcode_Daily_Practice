@@ -29,6 +29,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2239-find-closest-number-to-zero](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2239-find-closest-number-to-zero/) | Easy |
@@ -257,6 +258,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,4 +315,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
