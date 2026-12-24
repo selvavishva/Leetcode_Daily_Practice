@@ -87,6 +87,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0013-roman-to-integer/) | Easy |
+| [0319-bulb-switcher](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0836-rectangle-overlap/) | Easy |
@@ -326,4 +327,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/selvavishva/Leetcode_Daily_Practice/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
